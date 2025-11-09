@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>VisuLearn — Learn</title>
+<link rel="stylesheet" href="assets/css/styles.css"></head>
+<body class="page-root">
+<header class="site-header glass"><div class="brand"><h1>Visu<span>Learn</span></h1></div>
+<nav class="nav"><a href="index.html">Home</a><a href="algorithms.html">Algorithms</a><a href="structures.html">Structures</a><a href="compare.html">Compare</a><a href="learn.html" class="active">Learn</a><a href="about.html">About</a></nav></header>
+<main class="container">
+  <h2>Theory & Code Tracing</h2>
+  <div class="panel trace-panel">
+    <div class="trace-left">
+      <h3 id="trace-title">Bubble Sort — Trace</h3>
+      <pre id="pseudocode" class="code-block"></pre>
+      <div class="trace-controls">
+        <button id="trace-play" class="btn primary">Play Trace</button>
+        <button id="trace-step" class="btn">Step</button>
+        <button id="trace-reset" class="btn ghost">Reset</button>
+      </div>
+    </div>
+    <div class="trace-right">
+      <div id="trace-canvas" class="sorting-canvas"></div>
+      <div class="progress-row"><div id="trace-progress" class="progress"><div class="progress-bar"></div></div></div>
+    </div>
+  </div>
+</main>
+<script src="assets/js/sorting.js"></script>
+<script src="assets/js/main.js"></script>
+</body></html>
